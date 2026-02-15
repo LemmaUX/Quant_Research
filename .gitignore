@@ -1,0 +1,60 @@
+# Datasets y archivos de datos pesados
+datasets/
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.json
+*.h5
+*.hdf5
+
+# Modelos y pesos entrenados
+*.npz
+*.onnx
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y bases de datos
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+~*
